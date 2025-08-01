@@ -24,3 +24,6 @@ app.MapGet("/me", (ClaimsPrincipal user) =>
 }).RequireAuthorization();
 
 app.Run();
+
+
+public partial class Program { } // For testing purposes, to allow the WebApplicationFactory to create an instance of the application.
